@@ -52,6 +52,7 @@ export default function CommentForm({ postId }) {
           style={{ minHeight: 100 }}
           required
         />
+        <div className="hint">欢迎理性交流，评论将展示在文章下方（作者：贺宇轩 2024214368）</div>
       </div>
       <button className="btn" type="submit" disabled={loading}>
         {loading ? '提交中...' : '发表评论'}
