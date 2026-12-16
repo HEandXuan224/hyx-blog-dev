@@ -58,7 +58,7 @@ npm install
 npm run dev
 ```
 
-浏览器打开 http://localhost:3000
+浏览器打开 http://localhost:3000，也可部署到 Vercel 公网访问（功能分支更新的说明）
 
 ## 🔌 API 接口
 
