@@ -1,0 +1,31 @@
+[
+  {
+    "id": "welcome",
+    "title": "欢迎来到贺宇轩的个人博客",
+    "author": "贺宇轩",
+    "studentId": "2024214368",
+    "tags": ["随笔", "公告"],
+    "content": "## 你好，陌生人 👋\n\n这是**贺宇轩**（学号 2024214368）的个人博客系统，基于 Next.js 开发。\n\n### 这个博客能做什么\n\n- 浏览已发布的文章\n- 发布新文章\n- 对文章发表评论\n\n> 本项目为《计算机系统（1）》项目实验3&4 的交付成果。",
+    "views": 128,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "comments": [
+      {
+        "id": "c-welcome-1",
+        "author": "访客",
+        "content": "第一篇博客，很棒！",
+        "createdAt": "2026-12-02T12:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "nextjs-notes",
+    "title": "Next.js App Router 学习笔记",
+    "author": "贺宇轩",
+    "studentId": "2024214368",
+    "tags": ["技术", "前端"],
+    "content": "## App Router 简介\n\nNext.js 13+ 引入了基于 `app/` 目录的路由方案。\n\n### 核心约定\n\n- `page.js` 定义页面\n- `layout.js` 定义布局\n- `route.js` 定义 API 接口\n\n```js\nexport async function GET() {\n  return Response.json({ ok: true });\n}\n```\n\n文件路径即路由，非常直观。",
+    "views": 86,
+    "createdAt": "2026-12-08T14:20:00.000Z",
+    "comments": []
+  }
+]
