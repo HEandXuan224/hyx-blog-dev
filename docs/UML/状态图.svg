@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="620" viewBox="0 0 1240 620" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="1240" height="620" fill="#ffffff"/>
+  <text x="620" y="42" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2329">个人博客系统 —— 文章审核状态图</text>
+  <text x="620" y="70" text-anchor="middle" font-size="14" fill="#8a8f99">贺宇轩 · 2024214368 · 5 个状态，标注触发事件</text>
+
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <g font-size="16" fill="#1f2329" text-anchor="middle">
+    <rect x="70" y="180" width="150" height="70" rx="35" fill="#f0f1f3" stroke="#8a8f99" stroke-width="2"/>
+    <text x="145" y="210">草稿</text>
+    <text x="145" y="232" font-size="12" fill="#8a8f99">Draft</text>
+
+    <rect x="370" y="180" width="150" height="70" rx="35" fill="#fff3e8" stroke="#e08a2e" stroke-width="2"/>
+    <text x="445" y="210">待审核</text>
+    <text x="445" y="232" font-size="12" fill="#8a8f99">Pending</text>
+
+    <rect x="670" y="180" width="150" height="70" rx="35" fill="#e8f7ee" stroke="#2e9e5b" stroke-width="2"/>
+    <text x="745" y="210">已发布</text>
+    <text x="745" y="232" font-size="12" fill="#8a8f99">Published</text>
+
+    <rect x="970" y="180" width="150" height="70" rx="35" fill="#fdecec" stroke="#d94a4a" stroke-width="2"/>
+    <text x="1045" y="210">已下线</text>
+    <text x="1045" y="232" font-size="12" fill="#8a8f99">Offline</text>
+
+    <rect x="670" y="420" width="150" height="70" rx="35" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="745" y="450">已归档</text>
+    <text x="745" y="472" font-size="12" fill="#4f46e5">Archived</text>
+  </g>
+
+  <g stroke="#4f46e5" stroke-width="2" fill="none" marker-end="url(#arr3)">
+    <line x1="220" y1="215" x2="370" y2="215"/>
+    <line x1="520" y1="215" x2="670" y2="215"/>
+    <line x1="820" y1="215" x2="970" y2="215"/>
+  </g>
+  <g font-size="13" fill="#3c4553" text-anchor="middle">
+    <text x="295" y="202">提交审核</text>
+    <text x="295" y="248" font-size="11" fill="#8a8f99">submit()</text>
+    <text x="595" y="202">审核通过</text>
+    <text x="595" y="248" font-size="11" fill="#8a8f99">approve()</text>
+    <text x="895" y="202">手动下线</text>
+    <text x="895" y="248" font-size="11" fill="#8a8f99">takeDown()</text>
+  </g>
+
+  <g stroke="#d94a4a" stroke-width="2" fill="none" marker-end="url(#arr3)" stroke-dasharray="6 4">
+    <path d="M445 250 Q445 320 200 320 Q145 320 145 250"/>
+  </g>
+  <text x="300" y="312" font-size="13" fill="#d94a4a" text-anchor="middle">审核驳回 reject()</text>
+
+  <g stroke="#2e9e5b" stroke-width="2" fill="none" marker-end="url(#arr3)" stroke-dasharray="6 4">
+    <path d="M1045 250 Q1045 330 745 420"/>
+  </g>
+  <text x="930" y="330" font-size="13" fill="#2e9e5b" text-anchor="middle">归档 archive()</text>
+
+  <g stroke="#e08a2e" stroke-width="2" fill="none" marker-end="url(#arr3)" stroke-dasharray="6 4">
+    <path d="M745 420 Q745 330 745 250"/>
+  </g>
+  <text x="760" y="360" font-size="13" fill="#e08a2e" text-anchor="middle">重新发布 republish()</text>
+
+  <circle cx="145" cy="360" r="10" fill="none" stroke="#8a8f99" stroke-width="2"/>
+  <text x="145" y="393" font-size="12" fill="#8a8f99" text-anchor="middle">初始状态</text>
+
+  <text x="40" y="590" font-size="12" fill="#8a8f99">图 3　文章状态图：草稿 → 待审核 → 已发布 → 已下线 / 已归档，共 5 个状态及触发事件</text>
+</svg>
