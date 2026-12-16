@@ -58,7 +58,7 @@ npm install
 npm run dev
 ```
 
-浏览器打开 http://localhost:3000
+浏览器打开 http://localhost:3000 查看首页（main 分支更新的本地访问说明）
 
 ## 🔌 API 接口
 
