@@ -20,7 +20,7 @@
 - **后端**：Next.js API Routes（Serverless Functions）
 - **数据存储**：JSON 文件持久化（`data/posts.json`）
 - **Markdown 渲染**：marked
-- **部署**：Vercel（公网可访问）
+- **部署**：WorkBuddy 应用发布（Node HTTP 服务，公网可访问）
 
 ## 📁 项目结构
 
@@ -58,7 +58,9 @@ npm install
 npm run dev
 ```
 
-浏览器打开 http://localhost:3000 查看首页；也可部署到 Vercel 公网访问（已合并 main 与功能分支双方的说明，手动解决冲突）
+浏览器打开 http://localhost:3000 查看首页；也可通过公网链接访问：https://hyx-personal-blog.app.workbuddy.host/?sharecode=2DO5PKE3RZ
+
+> 说明：README 中的本地访问说明与部署说明曾由 main 与功能分支同时修改，产生冲突并已手动解决合并（见提交 `3017aef`）。
 
 ## 🔌 API 接口
 
@@ -72,9 +74,11 @@ npm run dev
 
 ## ☁️ 部署说明
 
-项目已配置 Vercel 部署（见 `vercel.json`）。推送到 GitHub 后在 Vercel 导入仓库即可一键部署。
+项目已通过 WorkBuddy 应用发布部署为单端口 Node HTTP 服务，公网地址：https://hyx-personal-blog.app.workbuddy.host/?sharecode=2DO5PKE3RZ
 
-> **关于 Serverless 数据持久化**：Vercel 等 Serverless 平台文件系统只读，`lib/store.js` 会自动降级为内存存储（进程内有效）。若需在 Serverless 上长期持久化，可将 `lib/store.js` 替换为 Supabase / Vercel KV，接口保持不变。
+部署流程：`npm install && npm run build`，随后 `npm start`（`next start -H 0.0.0.0 -p ${PORT:-3000}`，监听 `PORT` 并绑定 `0.0.0.0`）。仓库同时保留 `vercel.json`，如需迁移至 Vercel 可直接导入 GitHub 仓库一键部署。
+
+> **关于 Serverless 数据持久化**：部分云平台文件系统只读，`lib/store.js` 会自动降级为内存存储（进程内有效）。当前发布环境可写 `data/posts.json`，已验证文章与评论持久化；若迁移到只读 Serverless 平台并需长期持久化，可将 `lib/store.js` 替换为 Supabase / Vercel KV，接口保持不变。
 
 ## 📄 实验文档
 
